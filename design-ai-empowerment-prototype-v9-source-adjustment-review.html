@@ -1959,7 +1959,6 @@ div:hover > .group-actions {
                               <button class="thumb-remove" type="button" v-if="!isConfigReadonly"
                                       @click="removeProductImage(img.id)" :aria-label="'移除 ' + img.name">✕</button>
                             </div>
-                            <span class="review-source-name" :title="img.name">{{ img.name }}</span>
                           </div>
                           <button type="button" class="product-image-add" v-if="!isConfigReadonly && productImages.length < maxSourceImages"
                                   @click="openBgPicker()" title="上传或选择源素材" aria-label="上传或选择源素材">+</button>
